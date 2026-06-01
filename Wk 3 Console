@@ -1,0 +1,170 @@
+> PlantGrowth
+   weight group
+1    4.17  ctrl
+2    5.58  ctrl
+3    5.18  ctrl
+4    6.11  ctrl
+5    4.50  ctrl
+6    4.61  ctrl
+7    5.17  ctrl
+8    4.53  ctrl
+9    5.33  ctrl
+10   5.14  ctrl
+11   4.81  trt1
+12   4.17  trt1
+13   4.41  trt1
+14   3.59  trt1
+15   5.87  trt1
+16   3.83  trt1
+17   6.03  trt1
+18   4.89  trt1
+19   4.32  trt1
+20   4.69  trt1
+21   6.31  trt2
+22   5.12  trt2
+23   5.54  trt2
+24   5.50  trt2
+25   5.37  trt2
+26   5.29  trt2
+27   4.92  trt2
+28   6.15  trt2
+29   5.80  trt2
+30   5.26  trt2
+> hist (PlantGrowth$weight,
++ breaks = seq(3.3, 6.6, by = 0.3),
++ main = "Histogram of Weight",
++ xlab = "Weight"
++ )
+> boxplot (weight ~ group,
++ data = PlantGrowth,
++ main = "Plant Weights by Group",
++ xlab = "Group",
++ ylab = "Weight"
++ )
+> hist (PlantGrowth$weight,
++ breaks = seq(3.3, 6.6, by = 0.3),
++ main = "Histogram of Weight",
++ xlab = "Weight"
++ )
+> boxplot (weight ~ group,
++ data = PlantGrowth,
++ main = "Plant Weights by Group",
++ xlab = "Group",
++ ylab = "Weight"
++ )
+> boxplot (group ~ weight,
++ data = PlantGrowth,
++ main = "Plant Weights by Group",
++ xlab = "Weight",
++ ylab = "Group"
++ )
+> boxplot (weight ~ group,
++ data = PlantGrowth,
++ main = "Plant Weights by Group",
++ xlab = "Group",
++ ylab = "Weight"
++ )
+> barplot (weight > 5.5 ~ group,
++ data = PlantGrowth,
++ main = "Plant Weight Above 5.5 by Group"
++ xlab = "Group",
+Error: unexpected symbol in:
+"main = "Plant Weight Above 5.5 by Group"
+xlab"
+> barplotbarplot (weight > 5.5 ~ group,
++ + data = PlantGrowth,
+Error: unexpected '=' in:
+"barplotbarplot (weight > 5.5 ~ group,
++ data ="
+> + main = "Plant Weight Above 5.5 by Group"
+Error in +main = "Plant Weight Above 5.5 by Group" : 
+  could not find function "+<-"
+> + xlab = "Group"
+Error in +xlab = "Group" : could not find function "+<-"
+> barplot (weight > 5.5 ~ group,
++ data = PlantGrowth,
++ main = "Plant Weight Above 5.5",
++ xlab = "Group",
++ ylab = "Weight")
+Error in barplot.formula(weight > 5.5 ~ group, data = PlantGrowth, main = "Plant Weight Above 5.5",  : 
+  duplicated categorical values - try another formula or subset
+> barplot (weight > 5.5 ~ group,
++ + data = PlantGrowth,
+Error: unexpected '=' in:
+"barplot (weight > 5.5 ~ group,
++ data ="
+> + main = "Plant Weight Above 5.5",
+Error: unexpected ',' in "+ main = "Plant Weight Above 5.5","
+> + xlab = "Group",
+Error: unexpected ',' in "+ xlab = "Group","
+> + ylab = "Weight")barplot (weight(> 5.5) ~ group,
+Error: unexpected ')' in "+ ylab = "Weight")"
+> data = PlantGrowth,
+Error: unexpected ',' in "data = PlantGrowth,"
+> main = "Plant Weight Above 5.5",
+Error: unexpected ',' in "main = "Plant Weight Above 5.5","
+> xlab = "Group",
+Error: unexpected ',' in "xlab = "Group","
+> ylab = "Weight")
+Error: unexpected ')' in "ylab = "Weight")"
+> barplot (weight(> 5.5) ~ group,
+Error: unexpected '>' in "barplot (weight(>"
+> data = PlantGrowth
+> main = "Plant Weight Above 5.5"
+> xlab = "Group"
+> ylab = "Weight")
+Error: unexpected ')' in "ylab = "Weight")"
+> barplot (weight ~ group,
++ data = PlantGrowth
++ main = "Plant Weight Above 5.5"
+Error: unexpected symbol in:
+"data = PlantGrowth
+main"
+> xlab = "Group"
+> ylab = "Weight"
+> )
+Error: unexpected ')' in ")"
+> barplot (weight ~ group,
++ data = PlantGrowth,
++ main = "Plant Weight Above 5.5",
++ xlab = "Group",
++ ylab = "Weight"
++ )
+Error in barplot.formula(weight ~ group, data = PlantGrowth, main = "Plant Weight Above 5.5",  : 
+  duplicated categorical values - try another formula or subset
+> help("barplot")
+> barplot (weight ~ group,
++ data = PlantGrowth,
++ main = "Plant Weight Above 5.5",
++ xlab = "Group",
++ ylab = "Weight"
++ )
+Error in barplot.formula(weight ~ group, data = PlantGrowth, main = "Plant Weight Above 5.5",  : 
+  duplicated categorical values - try another formula or subset
+> plot (weight ~ group,
++ data = PlantGrowth,
++ main = "Plant Weight Above 5.5",
++ xlab = "Group",
++ ylab = "Weight"
++ )
+> Above = subset(PlantGrowth$weight > 5.5)
+Error in subset.default(PlantGrowth$weight > 5.5) : 
+  argument "subset" is missing, with no default
+> Above = subset.PlantGrowth$weight > 5.5
+Error: object 'subset.PlantGrowth' not found
+> Above = PlantGrowth$weight > 5.5
+> Above
+ [1] FALSE  TRUE FALSE  TRUE FALSE FALSE FALSE FALSE FALSE FALSE FALSE FALSE FALSE FALSE  TRUE FALSE  TRUE FALSE FALSE FALSE  TRUE FALSE  TRUE FALSE FALSE FALSE FALSE  TRUE  TRUE FALSE
+> group_counts = table(Above$group)
+Error in Above$group : $ operator is invalid for atomic vectors
+> data("PlantGrowth")
+> above = subset(PlantGrowth, weight > 5.5)
+> group_counts = table(above$group)
+> colors = c("purple", "grey")
+> barplot(group_counts,
++ col = colors,
++ main = "Plant Groups Weight > 5.5",
++ xlab = "Group",
++ ylab = "Count"
++ )
+> 
